@@ -88,12 +88,12 @@ export function About() {
               <p>
                 Started as a passionate software developer in India, I specialized in creating 
                 innovative AI solutions and web applications. The journey led me to the UK, 
-                where I've been working with international clients and expanding my expertise.
+                where I&apos;ve been working with international clients and expanding my expertise.
               </p>
               <p>
                 With the SM AI Application successfully deployed on cloud platforms and serving 
-                real users, we're now ready to scale globally. As I prepare for my ILR in the 
-                next 2 years, we're establishing SM Global AI Solutions to serve clients across 
+                real users, we&apos;re now ready to scale globally. As I prepare for my ILR in the 
+                next 2 years, we&apos;re establishing SM Global AI Solutions to serve clients across 
                 both UK and India.
               </p>
               <p>

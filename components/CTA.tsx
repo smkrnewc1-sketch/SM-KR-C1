@@ -56,7 +56,7 @@ export function Contact() {
           <h2 className="text-4xl md:text-5xl font-bold mb-4">Get In Touch</h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
             Ready to transform your business with AI and digital solutions? 
-            Let's discuss your project and create something amazing together.
+            Let&apos;s discuss your project and create something amazing together.
           </p>
         </motion.div>
 
